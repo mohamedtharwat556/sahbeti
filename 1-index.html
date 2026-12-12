@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%9C%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Almarai:wght@300;400;700&family=Marhey:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Almarai:wght@300;400;700&family=Marhey:wght@400;600&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --night:#08050f;
@@ -287,6 +287,79 @@
     html{scroll-behavior:auto}
   }
 </style>
+<style id="theme-fem">
+/* ===== ثيم أنثوي ناعم: وردي / موڤ / كريمي / ذهبي ===== */
+:root{
+  --bg:#fdf7f5; --bg-2:#f9edf1;
+  --violet:#b07bb6; --violet-2:#cfa8d6;
+  --rose:#e08aa6; --gold:#b8862f;
+  --text:#432b3d; --muted:#8a6b7e;
+  --glass:rgba(255,255,255,.72); --line:rgba(193,154,91,.26);
+}
+body{
+  background:linear-gradient(180deg,#fffdfb 0%,#fdf1f4 45%,#fbf6ee 100%);
+  color:#432b3d; font-size:20px; line-height:1.95;
+  font-family:'Tajawal','Almarai',system-ui,sans-serif;
+}
+.glow-bg{background:
+  radial-gradient(70% 45% at 50% 0%,rgba(240,190,210,.55) 0%,rgba(255,255,255,0) 62%),
+  radial-gradient(60% 40% at 88% 76%,rgba(210,180,230,.32) 0%,rgba(255,255,255,0) 70%),
+  radial-gradient(50% 40% at 6% 44%,rgba(246,225,192,.5) 0%,rgba(255,255,255,0) 70%)}
+#sky{opacity:.45}
+h1,h2,h3,.hero h1,#introName,.bday .date{font-family:'Amiri',serif!important;font-weight:700}
+#intro{background:radial-gradient(120% 80% at 50% 40%,#fffaf8 0%,#fbeef2 70%)}
+.pre{color:#a98a9c}
+#introName{background:linear-gradient(160deg,#7d4f7a 0%,#b07bb6 42%,#e08aa6 76%,#c19a5b 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 22px rgba(176,123,182,.22))}
+.name-line{background:linear-gradient(90deg,transparent,rgba(193,154,91,.85),transparent)}
+.from{color:#8a5f78}
+.lock-form .lbl{color:#7d5c6e}
+#nameInput{background:#fff;border:1px solid rgba(193,154,91,.35);color:#432b3d;
+  box-shadow:0 6px 18px rgba(176,123,182,.10)}
+#nameInput::placeholder{color:#b79ba8}
+#unlockBtn{background:linear-gradient(135deg,#e6a3b8,#b07bb6);color:#fff;
+  box-shadow:0 10px 24px rgba(176,123,182,.26)}
+#lockMsg{color:#c0646f}
+.tap-hint{color:#a98a9c}
+.hero .kicker,.eyebrow{color:#a97f97}
+.hero h1{background:linear-gradient(160deg,#6f4468,#b07bb6 45%,#e08aa6 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;filter:none}
+.hero .sub{color:#6d4a60}
+.hero .sub b{color:#c0648a}
+.counter .num{color:#a4577f;text-shadow:0 6px 20px rgba(224,138,166,.22)}
+.counter .lbl{color:#7d5c6e}
+.counter .since{color:#9a7f8d}
+.chip{color:#8a5f78;border-color:rgba(193,154,91,.3);background:#fff}
+.scroll-hint{color:#a98a9c}
+h2.sec{color:#5d3a52}
+p.sub{color:#8a6b7e}
+.card{background:rgba(255,255,255,.74);border:1px solid rgba(193,154,91,.24);
+  box-shadow:0 18px 44px rgba(176,123,182,.10),inset 0 1px 0 rgba(255,255,255,.85)}
+.scratch-wrap{background:#f6e9ee;border:1px solid rgba(193,154,91,.3);
+  box-shadow:0 18px 40px rgba(176,123,182,.16)}
+.shot .cap{color:#b07a2e;font-size:19px}
+.letter:before{background:radial-gradient(50% 50% at 50% 50%,rgba(240,190,210,.4),transparent 70%)}
+.letter .paper{color:#452c40;font-size:20px;line-height:1.95}
+.letter .sig{color:#b0567e}
+.bubble{background:rgba(240,190,210,.3);border:1px solid rgba(224,138,166,.26);color:#452c40;font-size:19px}
+.bubble.short{background:rgba(214,190,236,.3);border-color:rgba(176,123,182,.26)}
+.thread-note{color:#9a7f8d}
+.note p{color:#452c40;font-size:19.5px}
+.note .sign{color:#b0567e}
+.bday .date{background:linear-gradient(160deg,#6f4468,#e08aa6 60%,#c19a5b);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.bday h2{color:#5d3a52}.bday p{color:#8a6b7e}
+footer{color:#9a7f8d}
+#banner{background:rgba(255,255,255,.95);border:1px solid rgba(193,154,91,.3);
+  box-shadow:0 14px 34px rgba(176,123,182,.16)}
+#banner .av{background:linear-gradient(150deg,#e6a3b8,#b07bb6)}
+#banner .t1{color:#5d3a52}#banner .t2{color:#8a6b7e}
+#musicBtn{background:rgba(255,255,255,.92);border:1px solid rgba(193,154,91,.35);
+  color:#b07bb6;box-shadow:0 12px 28px rgba(176,123,182,.16)}
+#musicBtn.paused{color:#b79ba8}
+</style>
+
 </head>
 <body class="locked">
 
@@ -332,13 +405,8 @@
 
     <div class="counter">
       <div class="num" id="daysNum">٠</div>
-      <div class="lbl">يوم إحنا مع بعض</div>
+      <div class="lbl">يوم ما عرفتك</div>
       <div class="since">من ١٧ نوفمبر ٢٠٢٥</div>
-    </div>
-
-    <div class="chips">
-      <span class="chip">١٧ نوفمبر عيد ميلادك</span>
-      <span class="chip">ونفس اليوم عرفتك</span>
     </div>
     <div class="scroll-hint">انزلي تحت ↓</div>
   </section>
@@ -355,7 +423,7 @@
           <canvas></canvas>
           <div class="scratch-hint">خرمشي هنا</div>
         </div>
-        <div class="cap">التورتة اللي في إيدك دي كانت أحلى من كل اللي في المحل، وأنا لسه فاكرة شكلها.</div>
+        <div class="cap">شوفي الضحكة دي. دي أحلى حاجة في الدنيا، وربنا يخليها ليكي. كل سنة وإنتي بتضحكي كده.</div>
       </div>
 
       <div class="shot reveal">
@@ -364,7 +432,7 @@
           <canvas></canvas>
           <div class="scratch-hint">خرمشي هنا</div>
         </div>
-        <div class="cap">الضحكة دي بالذات هي السبب. أي يوم يبقى وحش، بفتكرها وأنا أرجع أحسن.</div>
+        <div class="cap">أنا عارفة إنك قوية أكتر من اللي الناس شايفينه، وعارفة إن اللي جواكي كتير. وأنا معاكي في كله، ومش هسيبك.</div>
       </div>
 
       <div class="shot reveal">
@@ -373,7 +441,7 @@
           <canvas></canvas>
           <div class="scratch-hint">خرمشي هنا</div>
         </div>
-        <div class="cap">وقفتي قدام المراية نص ساعة وأنا مستنية… بس تستاهلي، طلعتي حلوة والله.</div>
+        <div class="cap">بصي في المراية وقولي: أنا حلوة، أنا كفاية، وعندي واحدة بتحبني. أنا هنا يا صاحبتي.</div>
       </div>
     </section>
 
@@ -387,7 +455,7 @@
 
     <section style="padding-top:0">
       <div class="card">
-        <div class="eyebrow">كلام قلتهولك</div>
+        <div class="eyebrow">كلام من القلب</div>
         <h2 class="sec">اقريه واحدة واحدة</h2>
         <p class="sub">ولو دمعة نزلت، عادي… أنا مش شايفة</p>
         <div class="thread" id="thread"></div>
@@ -402,15 +470,6 @@
         <p>أنا عارفة إنك تعبتي، وإن اللي إنتي فيه مش بسيط، بس إنتي أقوى من اللي إنتي فاكراه. خدي نفس، وارتاحي شوية، ومتقسيش على نفسك.</p>
         <p>وأنا موجودة، في الأيام الحلوة والوحشة. أي وقت تحبي تكلمي، أنا سامعة… ولو الدنيا زهقتك، نعمل قهوة ونضحك على أي حاجة تافهة.</p>
         <div class="sign">حبيبة</div>
-      </div>
-    </section>
-
-    <section style="padding-top:0">
-      <div class="card bday reveal">
-        <div class="eyebrow">يومك</div>
-        <div class="date">١٧ نوفمبر</div>
-        <h2>كل سنة وإنتي طيبة يا ملك</h2>
-        <p>أول يوم عرفتك فيه كان عيد ميلادك، وده مش صدفة. أول عيد ليكي وإحنا صحاب، وعقبال سنين كتير إحنا فيها سوا.</p>
       </div>
     </section>
 
@@ -435,14 +494,14 @@ const CONFIG = {
   metDate: "2025-11-17",
   message: "النهارده كان أحلى يوم في حياتي بجد. من يوم ١٧/١١/٢٠٢٥ وحياتي بقت أحلى، وإنتي أكتر واحدة واقفة جنبي وبتعلي كل حاجة نفسي فيها. ونفسي أردلك اللي بتعمليه ليا، بس اللي نفسي فيه أكتر إني أشوفك أسعد واحدة في الدنيا وقلبك مرتاح.",
   lines: [
-    "يلا يروحي قومي صلي ركعتين على خاطر ربنا يريح قلبك",
-    "ربنا يريح بالك ويطمن قلبك يا عمري، وتلاقي نفسك أحسن من أي وقت، ويعوّض قلبك باللي يستاهلك، وأشوفك بتضحكي وأبقى أنا كمان فرحانة قد كده",
-    "وحقك عليّا أنا من الدنيا كلها والله",
-    "وحقك على عيني من كل مرة عينك نزلت دمعة فيها وأنا مش معاكي، أو اتلهيت عنك، بس دايمًا في بالي",
-    "أنا جنبك ومعاكي، ووالله العظيم مش هسيبك غير لما تبقي أحسن",
-    "إنتي نضيفة وربنا شاهد، وأنا عارفة إنك حاولتي لآخر نفس فيكي",
-    "بس إنتي غالية وتستاهلي الغالي، واللي زيك يحبيه والله",
-    "على خاطر ملك، لو ملك إيه عندك تهديه وتتوقيه لنفسك"
+    "خدي نفس عميق واستندي عليّا شوية… أنا معاكي، ومهما كان اليوم تقيل مش هسيبك لوحدك",
+    "أنا عارفة إنك بتتعبى أكتر من اللي الناس شايفينه، وأنا شايفة ده فيكي ومقدراه",
+    "إنتي كفاية زي ما إنتي… مش محتاجة تثبتي لحد حاجة، ولا تتغيري عشان حد",
+    "أنا فخورة بيكي، وباللي بتعدي فيه وبتكملي رغم كل حاجة، وده مش سهل",
+    "أي وقت تحبي تتكلمي أنا سامعة، ولو مش عايزة تتكلمي هقعد جانبك وخلاص",
+    "إنتي أقوى من اللي إنتي فاكرة، وأنا شايفة القوة دي فيكي حتى وإنتي تعبانة",
+    "مش هسيبك في أي يوم وحش، ده وعد بيني وبينك",
+    "وعلى خاطر ملك… أنا هنا، صاحبتك اللي هتفرح ليكي قبل أي حد"
   ]
 };
 /* ========================================================== */
@@ -667,20 +726,20 @@ shots.forEach((shot, idx) => {
     cv.width = Math.floor(w * DPR); cv.height = Math.floor(h * DPR);
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     const g = ctx.createLinearGradient(0, 0, w, h);
-    g.addColorStop(0, '#2a1a3d'); g.addColorStop(.45, '#3b2456'); g.addColorStop(1, '#241636');
+    g.addColorStop(0, '#e9cbd8'); g.addColorStop(.45, '#dcb8cb'); g.addColorStop(1, '#e5c8d6');
     ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
     ctx.globalAlpha = .5;
     for (let i = 0; i < 90; i++){
-      ctx.fillStyle = i % 3 ? 'rgba(216,196,245,.5)' : 'rgba(240,167,189,.45)';
+      ctx.fillStyle = i % 3 ? 'rgba(255,255,255,.65)' : 'rgba(176,123,182,.4)';
       ctx.beginPath(); ctx.arc(Math.random() * w, Math.random() * h, Math.random() * 1.8 + .4, 0, 6.29); ctx.fill();
     }
     ctx.globalAlpha = 1;
     ctx.textAlign = 'center';
-    ctx.fillStyle = 'rgba(255,255,255,.92)';
-    ctx.font = '600 18px Marhey, Cairo, sans-serif';
+    ctx.fillStyle = 'rgba(93,58,82,.9)';
+    ctx.font = '700 20px Tajawal, Almarai, sans-serif';
     ctx.fillText('خرمشي هنا', w / 2, h / 2 - 4);
     ctx.font = '400 12.5px Almarai, sans-serif';
-    ctx.fillStyle = 'rgba(216,196,245,.75)';
+    ctx.fillStyle = 'rgba(120,70,95,.7)';
     ctx.fillText('بإيدك أو بالماوس', w / 2, h / 2 + 24);
     painted = true;
   }
